@@ -23,3 +23,12 @@ run
 
 # Files from Forge MDK
 forge*changelog.txt
+
+# NeoForge / ModDevGradle
+runs
+run-data
+repo
+
+# built mod jars (the Gradle wrapper jar is kept)
+*.jar
+!gradle/wrapper/gradle-wrapper.jar

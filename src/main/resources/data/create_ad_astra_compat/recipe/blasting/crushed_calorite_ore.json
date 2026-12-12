@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "create_ad_astra_compat:crushed_calorite_ore"
+  },
+  "result": {
+    "id": "ad_astra:calorite_ingot",
+    "count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 100
+}

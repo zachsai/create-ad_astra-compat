@@ -1,0 +1,26 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "ad_astra:venus_calorite_ore"
+    }
+  ],
+  "processing_time": 400,
+  "results": [
+    {
+      "id": "create_ad_astra_compat:crushed_calorite_ore"
+    },
+    {
+      "chance": 0.75,
+      "id": "create_ad_astra_compat:crushed_calorite_ore"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "id": "ad_astra:venus_cobblestone"
+    }
+  ]
+}
