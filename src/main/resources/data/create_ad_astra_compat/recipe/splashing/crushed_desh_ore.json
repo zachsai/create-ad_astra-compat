@@ -1,0 +1,18 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "create_ad_astra_compat:crushed_desh_ore"
+    }
+  ],
+  "results": [
+    {
+      "id": "ad_astra:desh_nugget",
+      "count": 9
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:glowstone_dust"
+    }
+  ]
+}
