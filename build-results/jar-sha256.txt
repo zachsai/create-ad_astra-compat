@@ -1,0 +1,3 @@
+name: create_ad_astra_compat-neoforge-1.21.1-1.0.3.jar
+size_bytes: 21806
+sha256: 14229b1759b5bea45dfd09b32f01345a7c0b2f109b6ab16a6faa5bd3b77d6bdd
